@@ -1,0 +1,153 @@
+.page-banner {
+  background: linear-gradient(rgba(20, 40, 30, 0.8), rgba(20, 40, 30, 0.85)), url('/ayurveda_hero.jpg') no-repeat center center / cover;
+  padding: 150px 0 80px 0;
+  text-align: center;
+  color: white;
+}
+
+.page-banner h1 {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.page-banner p {
+  color: var(--secondary-color);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-intro-text .subtitle {
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.about-intro-text h2 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.about-intro-text .lead {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.philosophies-list {
+  margin-top: 30px;
+}
+
+.philosophies-list li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.philosophies-list .icon {
+  color: var(--secondary-color);
+  flex-shrink: 0;
+}
+
+.about-intro-image .image-wrapper {
+  position: relative;
+}
+
+.about-intro-image .image-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: -15px;
+  bottom: -15px;
+  border: 2px solid var(--secondary-color);
+  border-radius: 8px;
+  z-index: -1;
+}
+
+.about-intro-image img {
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+
+.core-values {
+  background-color: var(--accent-light);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.value-card {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.value-card .icon {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+.value-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .page-banner h1 {
+    font-size: 2.8rem;
+  }
+  .page-banner p {
+    font-size: 1rem;
+  }
+  .about-intro-text h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-banner {
+    padding: 120px 0 60px 0;
+  }
+  .page-banner h1 {
+    font-size: 2.2rem;
+  }
+  .about-intro-image .image-wrapper::before {
+    display: none;
+  }
+}

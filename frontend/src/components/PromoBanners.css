@@ -1,0 +1,166 @@
+.promo-banners-section {
+  background-color: var(--bg-color);
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.promo-banners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 40px;
+}
+
+/* If there's only one banner, make it full-width */
+.promo-banners-grid:has(> :nth-child(1):last-child) {
+  grid-template-columns: 1fr;
+}
+
+.promo-banner-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  padding: 50px;
+  box-shadow: var(--shadow);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.promo-banner-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Background image handling */
+.promo-bg-img-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.promo-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.promo-banner-card:hover .promo-bg-img {
+  transform: scale(1.06);
+}
+
+.promo-overlay-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(20, 40, 30, 0.95) 20%, rgba(20, 40, 30, 0.4) 60%, transparent 100%);
+}
+
+/* Content over overlay */
+.promo-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 600px;
+}
+
+.promo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(201, 159, 60, 0.3);
+}
+
+.tag-sparkle {
+  animation: pulseSparkle 2s infinite ease-in-out;
+}
+
+@keyframes pulseSparkle {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+
+.promo-title {
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: white;
+  line-height: 1.25;
+}
+
+.promo-desc {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.promo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  font-size: 0.85rem;
+}
+
+.promo-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.promo-banner-card:hover .promo-btn svg {
+  transform: translateX(5px);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 992px) {
+  .promo-banners-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .promo-banner-card {
+    min-height: 320px;
+    padding: 35px;
+  }
+  .promo-title {
+    font-size: 1.8rem;
+  }
+  .promo-desc {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .promo-banner-card {
+    min-height: 280px;
+    padding: 25px 20px;
+  }
+  .promo-title {
+    font-size: 1.5rem;
+  }
+  .promo-tag {
+    font-size: 0.65rem;
+    padding: 4px 10px;
+    margin-bottom: 15px;
+  }
+}

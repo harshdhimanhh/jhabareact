@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "_id": "p1",
+      "name": "Triphala Churna",
+      "description": "An ancient herbal formulation for digestive health and complete body rejuvenation.",
+      "price": 299,
+      "category": "Digestive Care",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "p2",
+      "name": "Ashwagandha Tablets",
+      "description": "Premium organic Ashwagandha to relieve stress, boost energy levels, and enhance vitality.",
+      "price": 450,
+      "category": "Rejuvenation",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "p3",
+      "name": "Chyawanprash Special",
+      "description": "Traditional immunity booster rich in Vitamin C, Amla, and 40+ exotic herbs.",
+      "price": 350,
+      "category": "Immunity",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "p4",
+      "name": "Anu Tailam (Nasal Drops)",
+      "description": "Ayurvedic oil for nasal administration, effective for sinusitis, headache, and hair health.",
+      "price": 150,
+      "category": "Daily Wellness",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "p_1779195477865",
+      "name": "vwergbv",
+      "description": "fwege",
+      "price": "2120",
+      "category": "Digestive Care",
+      "image": "/ayurveda_herbs.jpg"
+    }
+  ],
+  "treatments": [
+    {
+      "_id": "t1",
+      "title": "Consultation",
+      "description": "Expert Ayurvedic consultations: Personalized guidance for holistic wellness, tailored to your unique constitution and health needs.",
+      "image": "/ayurveda_hero.jpg"
+    },
+    {
+      "_id": "t2",
+      "title": "Ayurvedic Massage",
+      "description": "Experience rejuvenation through ancient techniques, promoting relaxation, balance, and vitality for holistic well-being.",
+      "image": "/ayurveda_massage.jpg"
+    },
+    {
+      "_id": "t3",
+      "title": "Herbal Medicine",
+      "description": "Explore the power of nature's remedies with our herbal medicine selection for holistic healing solutions.",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "t4",
+      "title": "Yoga and Meditation",
+      "description": "Cultivate inner peace, strength, and mindfulness through ancient practices for holistic well-being.",
+      "image": "/ayurveda_hero.jpg"
+    },
+    {
+      "_id": "t5",
+      "title": "Detoxification",
+      "description": "Cleanse your body naturally, promoting wellness, vitality, and rejuvenation through Ayurvedic purification methods.",
+      "image": "/ayurveda_herbs.jpg"
+    },
+    {
+      "_id": "t6",
+      "title": "Specialized Treatments",
+      "description": "Tailored Ayurvedic therapies designed to address individual health needs for holistic healing and wellness.",
+      "image": "/ayurveda_massage.jpg"
+    }
+  ],
+  "inquiries": [],
+  "categories": [
+    {
+      "_id": "c1",
+      "name": "Digestive Care",
+      "description": "Remedies for stomach, metabolic, and liver wellness."
+    },
+    {
+      "_id": "c2",
+      "name": "Rejuvenation",
+      "description": "Formulations to recover energy, vitality, and stress relief."
+    },
+    {
+      "_id": "c3",
+      "name": "Immunity",
+      "description": "Traditional immunity builders and wellness tonics."
+    },
+    {
+      "_id": "c4",
+      "name": "Daily Wellness",
+      "description": "Daily herbal supplements and health elixirs."
+    }
+  ],
+  "orders": [
+    {
+      "_id": "o_1779194692228",
+      "createdAt": "2026-05-19T12:44:52.228Z",
+      "customerName": "harsh",
+      "email": "harshd012123@gmail.com",
+      "phone": "9911287533",
+      "address": "test",
+      "items": [
+        {
+          "productId": "p2",
+          "name": "Ashwagandha Tablets",
+          "price": 450,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 900,
+      "transactionId": "TXN_VJ8Q8M1S8",
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing"
+    }
+  ],
+  "banners": [
+    {
+      "_id": "b1",
+      "title": "Monsoon Wellness & Immunity Campaign",
+      "subtitle": "Flat 20% Off Natural Elixirs",
+      "description": "Recharge your cells with traditional Panchakarma therapies and hand-picked immune-boosting organic formulations.",
+      "image": "/ayurveda_massage.jpg",
+      "buttonText": "Explore Remedies",
+      "buttonLink": "/product"
+    },
+    {
+      "_id": "b_1779195370368",
+      "title": "Exclusive Rejuvenation Packages",
+      "subtitle": "Get 15% Off Yoga & Spa",
+      "description": "Revitalize your body and soul with certified doctors and customized massage therapies.",
+      "image": "/ayurveda_massage.jpg",
+      "buttonText": "Book Rejuvenation",
+      "buttonLink": "/product"
+    }
+  ]
+}

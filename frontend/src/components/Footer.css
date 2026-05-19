@@ -1,0 +1,134 @@
+.footer {
+  background-color: var(--primary-color);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-top {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.footer-logo {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.footer-logo span {
+  color: var(--secondary-color);
+}
+
+.footer-about {
+  margin-bottom: 25px;
+  line-height: 1.8;
+}
+
+.social-links-footer {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links-footer a {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  transition: var(--transition);
+}
+
+.social-links-footer a:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-3px);
+}
+
+.footer-col h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-col h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 2px;
+  background-color: var(--secondary-color);
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  transition: var(--transition);
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: var(--secondary-color);
+  transform: translateX(5px);
+}
+
+.contact-list li, .hours-list li {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: flex-start;
+}
+
+.contact-list .icon, .hours-list .icon {
+  color: var(--secondary-color);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.contact-list a:hover {
+  color: var(--secondary-color);
+}
+
+.hours-list div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hours-list strong {
+  color: white;
+  font-weight: 500;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer .btn-secondary {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: white;
+}
+
+.footer .btn-secondary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
